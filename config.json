@@ -1,0 +1,11 @@
+{
+  "input_filename": "input/Input.xlsx",
+  "qdiscount_filename": "input/QDiscount.xlsx",
+  "expert_data_filename": "input/expert_ratings.json",
+  "outputs": {
+    "results": "Results.xlsx"
+  },
+  "pipeline": {
+    "write_outputs": true
+  }
+}

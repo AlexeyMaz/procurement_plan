@@ -1,0 +1,27 @@
+{
+  "category_comparison": {
+    "items": ["green", "traditional"],
+    "matrix": [
+      [1.0, 2.0],
+      [0.5, 1.0]
+    ]
+  },
+  "criteria_comparisons": {
+    "green": {
+      "items": ["GreenTech", "Emissions", "EcoCert"],
+      "matrix": [
+        [1.0, 0.5, 2.0],
+        [2.0, 1.0, 3.0],
+        [0.5, 0.3333333333, 1.0]
+      ]
+    },
+    "traditional": {
+      "items": ["Cost", "Quality", "Delivery"],
+      "matrix": [
+        [1.0, 2.0, 0.5],
+        [0.5, 1.0, 0.3333333333],
+        [2.0, 3.0, 1.0]
+      ]
+    }
+  }
+}

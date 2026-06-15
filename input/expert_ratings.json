@@ -1,0 +1,245 @@
+{
+  "linguistic_scale": {
+    "VL": [1, 1, 3],
+    "L": [1, 3, 5],
+    "M": [3, 5, 7],
+    "H": [5, 7, 9],
+    "VH": [7, 9, 9]
+  },
+  "suppliers": [
+    "Supplier 1",
+    "Supplier 2",
+    "Supplier 3",
+    "Supplier 4",
+    "Supplier 5"
+  ],
+  "ahp_expert_comparisons": {
+    "Expert 1": {
+      "group_importance": {
+        "items": ["green", "traditional"],
+        "matrix": [
+          [1, 3],
+          [0.3333333333, 1]
+        ]
+      },
+      "criteria_importance": {
+        "green": {
+          "items": ["GreenTech", "Emissions", "EcoCert"],
+          "matrix": [
+            [1, 0.3333333333333333, 3],
+            [3, 1, 5],
+            [0.3333333333, 0.2, 1]
+          ]
+        },
+        "traditional": {
+          "items": ["Cost", "Quality", "Delivery"],
+          "matrix": [
+            [1, 3, 0.3333333333333333],
+            [0.3333333333, 1, 0.2],
+            [3, 5, 1]
+          ]
+        }
+      }
+    },
+    "Expert 2": {
+      "group_importance": {
+        "items": ["green", "traditional"],
+        "matrix": [
+          [1, 3],
+          [0.3333333333, 1]
+        ]
+      },
+      "criteria_importance": {
+        "green": {
+          "items": ["GreenTech", "Emissions", "EcoCert"],
+          "matrix": [
+            [1, 0.2, 3],
+            [5, 1, 7],
+            [0.3333333333, 0.1428571429, 1]
+          ]
+        },
+        "traditional": {
+          "items": ["Cost", "Quality", "Delivery"],
+          "matrix": [
+            [1, 3, 0.2],
+            [0.3333333333, 1, 0.14285714285714285],
+            [5, 7, 1]
+          ]
+        }
+      }
+    },
+    "Expert 3": {
+      "group_importance": {
+        "items": ["green", "traditional"],
+        "matrix": [
+          [1, 3],
+          [0.3333333333, 1]
+        ]
+      },
+      "criteria_importance": {
+        "green": {
+          "items": ["GreenTech", "Emissions", "EcoCert"],
+          "matrix": [
+            [1, 0.3333333333333333, 1],
+            [3, 1, 3],
+            [1, 0.3333333333, 1]
+          ]
+        },
+        "traditional": {
+          "items": ["Cost", "Quality", "Delivery"],
+          "matrix": [
+            [1, 5, 0.3333333333333333],
+            [0.2, 1, 0.14285714285714285],
+            [3, 7, 1]
+          ]
+        }
+      }
+    },
+    "Expert 4": {
+      "group_importance": {
+        "items": ["green", "traditional"],
+        "matrix": [
+          [1, 1],
+          [1, 1]
+        ]
+      },
+      "criteria_importance": {
+        "green": {
+          "items": ["GreenTech", "Emissions", "EcoCert"],
+          "matrix": [
+            [1, 0.3333333333333333, 3],
+            [3, 1, 7],
+            [0.3333333333, 0.1428571429, 1]
+          ]
+        },
+        "traditional": {
+          "items": ["Cost", "Quality", "Delivery"],
+          "matrix": [
+            [1, 3, 0.3333333333333333],
+            [0.3333333333, 1, 0.2],
+            [3, 5, 1]
+          ]
+        }
+      }
+    },
+    "Expert 5": {
+      "group_importance": {
+        "items": ["green", "traditional"],
+        "matrix": [
+          [1, 1],
+          [1, 1]
+        ]
+      },
+      "criteria_importance": {
+        "green": {
+          "items": ["GreenTech", "Emissions", "EcoCert"],
+          "matrix": [
+            [1, 0.3333333333333333, 3],
+            [3, 1, 5],
+            [0.3333333333, 0.2, 1]
+          ]
+        },
+        "traditional": {
+          "items": ["Cost", "Quality", "Delivery"],
+          "matrix": [
+            [1, 3, 0.3333333333333333],
+            [0.3333333333, 1, 0.2],
+            [3, 5, 1]
+          ]
+        }
+      }
+    }
+  },
+  "groups": {
+    "green": {
+      "criteria": ["GreenTech", "Emissions", "EcoCert"],
+      "criteria_types": {
+        "GreenTech": "benefit",
+        "Emissions": "cost",
+        "EcoCert": "benefit"
+      },
+      "experts": {
+        "Expert 1": {
+          "Supplier 1": {"GreenTech": "H", "Emissions": "L", "EcoCert": "H"},
+          "Supplier 2": {"GreenTech": "VH", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 3": {"GreenTech": "M", "Emissions": "H", "EcoCert": "L"},
+          "Supplier 4": {"GreenTech": "H", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 5": {"GreenTech": "L", "Emissions": "M", "EcoCert": "VH"}
+        },
+        "Expert 2": {
+          "Supplier 1": {"GreenTech": "H", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 2": {"GreenTech": "H", "Emissions": "M", "EcoCert": "M"},
+          "Supplier 3": {"GreenTech": "L", "Emissions": "H", "EcoCert": "L"},
+          "Supplier 4": {"GreenTech": "H", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 5": {"GreenTech": "M", "Emissions": "L", "EcoCert": "VH"}
+        },
+        "Expert 3": {
+          "Supplier 1": {"GreenTech": "M", "Emissions": "L", "EcoCert": "H"},
+          "Supplier 2": {"GreenTech": "H", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 3": {"GreenTech": "L", "Emissions": "VH", "EcoCert": "M"},
+          "Supplier 4": {"GreenTech": "H", "Emissions": "M", "EcoCert": "VH"},
+          "Supplier 5": {"GreenTech": "L", "Emissions": "M", "EcoCert": "H"}
+        },
+        "Expert 4": {
+          "Supplier 1": {"GreenTech": "H", "Emissions": "L", "EcoCert": "M"},
+          "Supplier 2": {"GreenTech": "VH", "Emissions": "H", "EcoCert": "M"},
+          "Supplier 3": {"GreenTech": "M", "Emissions": "H", "EcoCert": "L"},
+          "Supplier 4": {"GreenTech": "M", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 5": {"GreenTech": "L", "Emissions": "M", "EcoCert": "VH"}
+        },
+        "Expert 5": {
+          "Supplier 1": {"GreenTech": "H", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 2": {"GreenTech": "H", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 3": {"GreenTech": "L", "Emissions": "H", "EcoCert": "M"},
+          "Supplier 4": {"GreenTech": "H", "Emissions": "M", "EcoCert": "H"},
+          "Supplier 5": {"GreenTech": "M", "Emissions": "L", "EcoCert": "VH"}
+        }
+      }
+    },
+    "traditional": {
+      "criteria": ["Cost", "Quality", "Delivery"],
+      "criteria_types": {
+        "Cost": "cost",
+        "Quality": "benefit",
+        "Delivery": "benefit"
+      },
+      "experts": {
+        "Expert 1": {
+          "Supplier 1": {"Cost": "M", "Quality": "H", "Delivery": "H"},
+          "Supplier 2": {"Cost": "L", "Quality": "M", "Delivery": "M"},
+          "Supplier 3": {"Cost": "H", "Quality": "H", "Delivery": "M"},
+          "Supplier 4": {"Cost": "M", "Quality": "M", "Delivery": "H"},
+          "Supplier 5": {"Cost": "L", "Quality": "M", "Delivery": "VH"}
+        },
+        "Expert 2": {
+          "Supplier 1": {"Cost": "M", "Quality": "H", "Delivery": "M"},
+          "Supplier 2": {"Cost": "L", "Quality": "M", "Delivery": "H"},
+          "Supplier 3": {"Cost": "H", "Quality": "H", "Delivery": "M"},
+          "Supplier 4": {"Cost": "M", "Quality": "M", "Delivery": "H"},
+          "Supplier 5": {"Cost": "L", "Quality": "H", "Delivery": "H"}
+        },
+        "Expert 3": {
+          "Supplier 1": {"Cost": "H", "Quality": "M", "Delivery": "H"},
+          "Supplier 2": {"Cost": "L", "Quality": "M", "Delivery": "M"},
+          "Supplier 3": {"Cost": "M", "Quality": "H", "Delivery": "L"},
+          "Supplier 4": {"Cost": "M", "Quality": "H", "Delivery": "H"},
+          "Supplier 5": {"Cost": "L", "Quality": "M", "Delivery": "H"}
+        },
+        "Expert 4": {
+          "Supplier 1": {"Cost": "M", "Quality": "H", "Delivery": "H"},
+          "Supplier 2": {"Cost": "L", "Quality": "H", "Delivery": "M"},
+          "Supplier 3": {"Cost": "H", "Quality": "M", "Delivery": "M"},
+          "Supplier 4": {"Cost": "M", "Quality": "M", "Delivery": "H"},
+          "Supplier 5": {"Cost": "L", "Quality": "H", "Delivery": "H"}
+        },
+        "Expert 5": {
+          "Supplier 1": {"Cost": "M", "Quality": "M", "Delivery": "H"},
+          "Supplier 2": {"Cost": "VL", "Quality": "H", "Delivery": "M"},
+          "Supplier 3": {"Cost": "H", "Quality": "H", "Delivery": "M"},
+          "Supplier 4": {"Cost": "M", "Quality": "M", "Delivery": "H"},
+          "Supplier 5": {"Cost": "L", "Quality": "H", "Delivery": "VH"}
+        }
+      }
+    }
+  }
+}

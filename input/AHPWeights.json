@@ -1,0 +1,50 @@
+{
+  "category": {
+    "items": [
+      "green",
+      "traditional"
+    ],
+    "weights": {
+      "green": 0.6666666666666666,
+      "traditional": 0.3333333333333333
+    },
+    "lambda_max": 2.0,
+    "consistency_index": 0.0,
+    "random_index": 0.0,
+    "consistency_ratio": 0.0
+  },
+  "criteria": {
+    "green": {
+      "items": [
+        "GreenTech",
+        "Emissions",
+        "EcoCert"
+      ],
+      "weights": {
+        "GreenTech": 0.29696133121411505,
+        "Emissions": 0.5396145502240142,
+        "EcoCert": 0.16342411856187072
+      },
+      "lambda_max": 3.0092027126775904,
+      "consistency_index": 0.004601356338795215,
+      "random_index": 0.58,
+      "consistency_ratio": 0.007933372997922785
+    },
+    "traditional": {
+      "items": [
+        "Cost",
+        "Quality",
+        "Delivery"
+      ],
+      "weights": {
+        "Cost": 0.2969613312141151,
+        "Quality": 0.16342411856187072,
+        "Delivery": 0.5396145502240143
+      },
+      "lambda_max": 3.0092027126775904,
+      "consistency_index": 0.004601356338795215,
+      "random_index": 0.58,
+      "consistency_ratio": 0.007933372997922785
+    }
+  }
+}
